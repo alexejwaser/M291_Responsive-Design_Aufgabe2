@@ -1,21 +1,74 @@
+@font-face {
+  font-family: "Uncut Sans";
+  src: url("UncutSans-Variable.ttf") format("truetype-variations");
+  font-weight: 100 900;
+  font-stretch: 75% 125%;
+}
+
 body {
   min-height: 100vh;
   margin: 0;
+  font-family: "Uncut Sans", sans-serif;
 }
 
 body {
   /* (1) Verwenden Sie display und flex-direction */
+  display: flex;
+  flex-direction: column;
 }
 
 .header,
 .footer {
   height: 50px;
   color: #ffffff;
-  background-color: #2487c6;
+  background-color: olivedrab;
+  padding: 25px;
 }
 
 .content {
   /* (2) Verwenden Sie flex-grow  */
-
+  flex-grow: 1;
   background-color: #f7f7f7;
+  color: #5c330b;
+  padding: 25px;
+  max-width: 600px;
+  margin: 0 auto;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 35px;
+  background-color: #c9c9c9;
+  border-radius: 15px;
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+.form input {
+  width: 280px;
+  max-width: 100%;
+  padding: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.25);
+  border-radius: 4px;
+}
+
+button {
+  width: 100px;
+  padding: 10px;
+  background-color: olivedrab;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 15px;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #4a621c;
 }
