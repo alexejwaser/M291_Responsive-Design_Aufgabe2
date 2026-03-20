@@ -72,3 +72,15 @@ button {
 button:hover {
   background-color: #4a621c;
 }
+
+#submitButton:disabled {
+  background-color: grey;
+  border: 1px solid grey;
+  cursor: not-allowed;
+}
+
+#errorMessage {
+  color: red;
+  font-size: 0.85rem;
+  text-align: center;
+}

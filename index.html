@@ -10,14 +10,15 @@
   <body>
     <div class="header">header</div>
     <div class="content">
-      <div class="form">
+      <form class="form">
         <h1>Login</h1>
         <label for="vorname">Name</label>
         <input type="text" id="vorname" name="vorname" />
         <label for="nachname">Nachname</label>
         <input type="text" id="nachname" name="nachname" />
-        <button type="submit">Submit</button>
-      </div>
+        <div id="errorMessage"></div>
+        <button type="submit" id="submitButton">Submit</button>
+      </form>
       <p>
         Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod
         tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
@@ -53,5 +54,6 @@
       </p>
     </div>
     <div class="footer">footer</div>
+    <script src="script.js"></script>
   </body>
 </html>
